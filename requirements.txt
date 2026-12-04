@@ -1,5 +1,5 @@
-google
 fastai
 voila
 ipywidgets
-pillow
+torch
+torchvision
