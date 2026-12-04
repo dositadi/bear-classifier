@@ -2,4 +2,6 @@ fastai
 voila
 ipywidgets
 torch
+ipywidgets
+IPython
 torchvision
